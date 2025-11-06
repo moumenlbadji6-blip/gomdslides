@@ -2,56 +2,56 @@
 
 ====
 
-# Writing
+# الكتابة
 
-- Write markdown into contents.md
-- wasmserve
-- open http://localhost:5000
+- اكتب بصيغة markdown في ملف contents.md
+- استخدم wasmserve
+- افتح http://localhost:5000
 
 ====
 
-# Deploy Example
+# مثال على النشر
 
 - make deploy
 - cd dist && python3 -m http.server
-- open http://localhost:8000
+- افتح http://localhost:8000
 
 ====
 
-# Usage
+# الاستخدام
 
-- `<-` preve page
-- `->` next page
-- `s` spotloght
-- `f` fullscreen
-- `r` reload contents.md
+- `<-` الصفحة السابقة
+- `->` الصفحة التالية
+- `s` الضوء الكاشف
+- `f` ملء الشاشة
+- `r` إعادة تحميل contents.md
 
 ====
 
-# Code
+# الكود
 
 ```go
 package main
 import "fmt"
 func main() {
-  fmt.Println("Hello!")
+  fmt.Println("مرحباً!")
 }
 ```
 
 ====
 
-# fragment
+# الأجزاء
 
 ```markdown
-## Item1 {.fragment}
+## العنصر الأول {.fragment}
 
-## Item2 {.fragment}
+## العنصر الثاني {.fragment}
 ```
 
-## Item1 {.fragment}
+## العنصر الأول {.fragment}
 
-## Item2 {.fragment}
+## العنصر الثاني {.fragment}
 
 ====
 
-# End
+# النهاية

@@ -1,33 +1,33 @@
-gomdslides suspended.
+تم إيقاف gomdslides.
 
-use https://github.com/nobonobo/spago-slides instead of this.
+استخدم https://github.com/nobonobo/spago-slides بدلاً من هذا.
 
 # gomdslides
 
-simplest presantation tool for gopher
-(wasm output written in go)
+أبسط أداة عرض تقديمي لمطوري Go
+(مخرجات wasm مكتوبة بلغة Go)
 
-- write in markdown
-- use wasmserve in development
-- "make dploy"
-- serve static files of only dist folder
+- اكتب بصيغة markdown
+- استخدم wasmserve في التطوير
+- "make deploy"
+- قدم الملفات الثابتة من مجلد dist فقط
 
-# deply example
+# مثال على النشر
 
 - make deploy
 - cd dist && python3 -m http.server
 - open http://localhost:8000
 
-# support features
+# الميزات المدعومة
 
-- code block & highlight
-- fragment
-- spotlight
+- كتل الأكواد والتمييز
+- الأجزاء (fragment)
+- الضوء الكاشف (spotlight)
 
-# usage
+# الاستخدام
 
-- `<-` preve page
-- `->` next page
-- `s` or mouse-middle-click spotloght
-- `f` fullscreen
-- `r` reload contents.md
+- `<-` الصفحة السابقة
+- `->` الصفحة التالية
+- `s` أو النقر بالزر الأوسط للفأرة لتفعيل الضوء الكاشف
+- `f` ملء الشاشة
+- `r` إعادة تحميل contents.md

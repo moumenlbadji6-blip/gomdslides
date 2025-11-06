@@ -27,7 +27,7 @@ func (c *Controller) Render() vecty.ComponentOrHTML {
 				},
 				event.Click(c.parent.Prev).PreventDefault(),
 			),
-			vecty.Text("<"),
+			vecty.Text(">"),
 		),
 		elem.Button(
 			vecty.Markup(
@@ -38,7 +38,7 @@ func (c *Controller) Render() vecty.ComponentOrHTML {
 				},
 				event.Click(c.parent.Next).PreventDefault(),
 			),
-			vecty.Text(">"),
+			vecty.Text("<"),
 		),
 	)
 }
