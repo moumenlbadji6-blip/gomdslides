@@ -1,57 +1,129 @@
-# GoMDSlides
+# عرض تقديمي عن لغة Go
 
 ====
 
-# Writing
+# مقدمة عن Go
 
-- Write markdown into contents.md
-- wasmserve
-- open http://localhost:5000
-
-====
-
-# Deploy Example
-
-- make deploy
-- cd dist && python3 -m http.server
-- open http://localhost:8000
+- لغة برمجة حديثة وفعالة
+- تم تطويرها بواسطة Google في عام 2007
+- مصممة للبرمجة المتزامنة والأداء العالي
 
 ====
 
-# Usage
+# مميزات Go
 
-- `<-` preve page
-- `->` next page
-- `s` spotloght
-- `f` fullscreen
-- `r` reload contents.md
+- **البساطة**: بناء جملة نظيف وسهل الفهم
+- **الأداء**: سرعة عالية في التنفيذ
+- **المتزامنة**: دعم ممتاز للـ goroutines
+- **الأمان**: إدارة تلقائية للذاكرة
 
 ====
 
-# Code
+# مثال على الكود الأساسي
 
 ```go
 package main
+
 import "fmt"
+
 func main() {
-  fmt.Println("Hello!")
+    fmt.Println("مرحباً بك في عالم Go!")
 }
 ```
 
 ====
 
-# fragment
+# المتغيرات والأنواع
 
-```markdown
-## Item1 {.fragment}
+- **var**: لتعريف المتغيرات
+- **const**: للثوابت
+- أنواع البيانات: int, string, bool, float64, إلخ
 
-## Item2 {.fragment}
+```go
+var name string = "Go"
+const version = 1.21
 ```
-
-## Item1 {.fragment}
-
-## Item2 {.fragment}
 
 ====
 
-# End
+# الدوال
+
+- **func**: لتعريف الدوال
+- دعم للدوال المجهولة والإغلاقات
+
+```go
+func greet(name string) string {
+    return "مرحباً " + name
+}
+
+func main() {
+    message := greet("المطور")
+    fmt.Println(message)
+}
+```
+
+====
+
+# المتزامنة مع Goroutines
+
+- **go**: لبدء goroutine جديد
+- **chan**: للقنوات للتواصل بين الـ goroutines
+
+```go
+func sayHello(ch chan string) {
+    ch <- "مرحباً من goroutine!"
+}
+
+func main() {
+    ch := make(chan string)
+    go sayHello(ch)
+    message := <-ch
+    fmt.Println(message)
+}
+```
+
+====
+
+# الأجزاء في العرض
+
+## الميزة الأولى {.fragment}
+
+- دعم للأجزاء في العرض التقديمي
+
+## الميزة الثانية {.fragment}
+
+- تظهر تدريجياً عند الضغط على السهم الأيمن
+
+## الميزة الثالثة {.fragment}
+
+- مثال عملي على الاستخدام
+
+====
+
+# أدوات Go الشائعة
+
+- **go mod**: لإدارة الوحدات
+- **go build**: لبناء البرامج
+- **go test**: لتشغيل الاختبارات
+- **go fmt**: لتنسيق الكود
+
+====
+
+# مشاريع شهيرة بـ Go
+
+- Docker
+- Kubernetes
+- Prometheus
+- Terraform
+
+====
+
+# الخاتمة
+
+- Go لغة قوية ومتنامية
+- مناسبة للتطبيقات السحابية والخدمات المصغرة
+- مجتمع نشط ودعم ممتاز
+
+شكراً للمتابعة!
+
+====

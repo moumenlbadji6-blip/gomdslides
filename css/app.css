@@ -2,6 +2,8 @@ body {
   overflow: hidden;
   font-size: 150%;
   line-height: 110%;
+  direction: rtl;
+  text-align: right;
 }
 
 #searchlight {
@@ -41,7 +43,7 @@ body {
 .controller {
   position: absolute;
   z-index: 1000;
-  right: 0;
+  left: 0;
   bottom: 0;
   padding: 0.5rem 0.5rem;
 }

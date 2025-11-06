@@ -23,6 +23,8 @@ var (
 // Setup ...
 func Setup() *Slides {
 	document.Get("body").Get("parentElement").Get("style").Set("backgroundColor", "white")
+	document.Get("body").Get("parentElement").Call("setAttribute", "lang", "ar")
+	document.Get("body").Get("parentElement").Call("setAttribute", "dir", "rtl")
 	meta := document.Call("createElement", "meta")
 	meta.Call("setAttribute", "name", "viewport")
 	meta.Call("setAttribute", "content", "width=device-width,initial-scale=1")
